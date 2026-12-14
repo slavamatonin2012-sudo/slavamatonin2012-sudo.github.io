@@ -1,0 +1,9 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local preview artifacts
+preview-*.png
+preview-*.html

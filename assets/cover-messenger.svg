@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Семейный чат — self-hosted мессенджер">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#041612"/>
+      <stop offset="0.55" stop-color="#07261f"/>
+      <stop offset="1" stop-color="#0a1c33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#43e6a0"/>
+      <stop offset="1" stop-color="#38e8ff"/>
+    </linearGradient>
+    <linearGradient id="bubbleIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#173a33"/>
+      <stop offset="1" stop-color="#122d29"/>
+    </linearGradient>
+    <linearGradient id="bubbleOut" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2e7f62"/>
+      <stop offset="1" stop-color="#22634c"/>
+    </linearGradient>
+    <pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#94a3b8" opacity="0.12"/>
+    </pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#dots)"/>
+  <circle cx="1010" cy="120" r="300" fill="#43e6a0" opacity="0.12"/>
+  <circle cx="130" cy="600" r="280" fill="#38e8ff" opacity="0.1"/>
+
+  <g transform="translate(84 96)">
+    <text x="0" y="0" fill="#43e6a0" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="6">FAMILY CHAT</text>
+    <text x="0" y="74" fill="#f3f7ff" font-family="Segoe UI, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-2">Семейный чат</text>
+    <text x="0" y="118" fill="#9aa8c2" font-family="Segoe UI, Arial, sans-serif" font-size="24">Свой сервер · чаты · файлы · звонки</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <g transform="translate(560 96)">
+      <rect width="556" height="492" rx="30" fill="#0b1a20" stroke="#43e6a0" stroke-opacity="0.25" stroke-width="2"/>
+      <rect width="556" height="78" rx="30" fill="#10262b"/>
+      <rect y="50" width="556" height="28" fill="#10262b"/>
+      <circle cx="42" cy="39" r="20" fill="url(#accent)"/>
+      <text x="80" y="34" fill="#eef7f4" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700">Семья</text>
+      <text x="80" y="56" fill="#7fd9b4" font-family="Segoe UI, Arial, sans-serif" font-size="13">5 участников · онлайн</text>
+      <circle cx="510" cy="39" r="7" fill="#43e6a0"/>
+
+      <g transform="translate(24 106)">
+        <rect width="286" height="64" rx="18" fill="url(#bubbleIn)"/>
+        <text x="18" y="27" fill="#8fe8c3" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Мама</text>
+        <text x="18" y="49" fill="#e6f5ef" font-family="Segoe UI, Arial, sans-serif" font-size="17">Кто сегодня ужинает дома?</text>
+      </g>
+      <g transform="translate(212 186)">
+        <rect width="320" height="64" rx="18" fill="url(#bubbleOut)"/>
+        <text x="18" y="49" fill="#f3fff9" font-family="Segoe UI, Arial, sans-serif" font-size="17">Я буду! И привезу пиццу 🍕</text>
+      </g>
+      <g transform="translate(24 266)">
+        <rect width="250" height="64" rx="18" fill="url(#bubbleIn)"/>
+        <text x="18" y="27" fill="#8fe8c3" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Петя</text>
+        <text x="18" y="49" fill="#e6f5ef" font-family="Segoe UI, Arial, sans-serif" font-size="17">Скиньте фото с прогулки</text>
+      </g>
+      <g transform="translate(188 346)">
+        <rect width="344" height="100" rx="18" fill="url(#bubbleOut)"/>
+        <rect x="16" y="16" width="68" height="68" rx="12" fill="#123c2e"/>
+        <path d="M32 66l16-20 12 14 10-12 14 18Z" fill="#43e6a0" opacity="0.8"/>
+        <circle cx="52" cy="36" r="7" fill="#9ff5d0"/>
+        <text x="100" y="42" fill="#f3fff9" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">IMG_2048.jpg</text>
+        <text x="100" y="68" fill="#b9e9d7" font-family="Segoe UI, Arial, sans-serif" font-size="14">2,4 МБ · нажмите, чтобы открыть</text>
+      </g>
+    </g>
+  </g>
+
+  <rect x="84" y="600" width="270" height="6" rx="3" fill="url(#accent)"/>
+  <text x="84" y="648" fill="#9aa8c2" font-family="Segoe UI, Arial, sans-serif" font-size="20">FastAPI · SQLite · WebSocket · WebRTC</text>
+</svg>
